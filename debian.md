@@ -11,7 +11,7 @@
 #       Copy oragono.init file into /etc/init.d
 #       
 #       /etc/init.d/oragono.init
-#       chmod +x oragono
+#       chmod +x oragono.init
 #       service oragono.init start
 #  
 #   ref:
